@@ -1,6 +1,7 @@
 title: PIKIMONI
 description: Онлайн-платформа для преподавания иностранных языков детям
 lang: ru-RU
+theme_name: default
 url: ""
 baseurl: ""
 markdown: kramdown

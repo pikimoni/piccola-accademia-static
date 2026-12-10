@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/content.css' | relative_url }}">
 </head>
 
-<body>{% include header.html %}<main>{{ content }}</main>{% include footer.html %}
+<body class="theme-{{ site.theme_name | default: 'default' | escape }}">{% include header.html %}<main>{{ content }}</main>{% include footer.html %}
     <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
 </body>
 

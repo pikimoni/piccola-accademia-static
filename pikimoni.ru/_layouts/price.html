@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<section class="page-hero">
+  <div class="wrap">
+    <h1>{{ page.title | escape }}</h1>
+    <p class="lead">{{ page.intro | escape }}</p>
+  </div>
+</section>
+<div class="content">
+  {% include price-table.html %}
+  {{ content }}
+</div>

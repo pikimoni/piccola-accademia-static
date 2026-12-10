@@ -1,0 +1,77 @@
+---
+layout: default
+---
+{% assign home = site.data.home %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">{{ home.eyebrow | escape }}</p>
+      <h1>{{ home.headline | escape }}</h1>
+      <p class="lead">{{ home.introduction | escape }}</p>
+      <p><a class="button" href="{{ '/vhod/' | relative_url }}">{{ home.start_label | escape }}</a> <a class="button alt" href="{{ '/price/' | relative_url }}">{{ home.prices_label | escape }}</a></p>
+      <p><a class="button" href="{{ home.video.url | escape }}">{{ home.video.label | escape }}</a></p>
+      <h2>{{ home.examples_title | escape }}</h2>
+      <p>{% for example in home.examples %}{% unless forloop.first %} · {% endunless %}<a href="{{ example.url | escape }}">{{ example.label | escape }}</a>{% endfor %}</p>
+    </div>
+    <aside class="hero-card">
+      <h2>{{ home.headline_subtitle | escape }}</h2>
+      <img class="feature-image" src="{{ '/assets/images/home/feature-01.png' | relative_url }}" alt="">
+      <p>{{ home.author_description | escape }}</p>
+      <a href="{{ home.story.url | escape }}">{{ home.story.label | escape }}</a> · <a href="{{ home.author_vk | escape }}">VK</a>
+    </aside>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <h2>{{ home.question | escape }}</h2>
+    <p class="lead">{{ home.explanation | escape }}</p>
+    <div class="grid">
+      {% for problem in home.problems %}
+      <article class="card">
+        <p>{{ problem.label | escape }}</p>
+        <h3>{{ problem.title | escape }}</h3>
+        <p><strong>{{ problem.solution_label | escape }}</strong> {{ problem.solution | escape }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    {% assign training_intro = home.training | split: home.seminar.label | first %}
+    <p>{{ training_intro | escape }}<a href="{{ home.seminar.url | escape }}">{{ home.seminar.label | escape }}</a></p>
+  </div>
+</section>
+<section class="section tint">
+  <div class="wrap">
+    <h2>{{ home.benefits_title | escape }}</h2>
+    <div class="grid">
+      {% for benefit in home.benefits %}
+      <article class="card"><h3>{{ benefit.title | escape }}</h3><p>{{ benefit.description | escape }}</p></article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="section" id="how-to-start">
+  <div class="wrap story-grid">
+    <p>{{ home.getting_started | escape }}</p>
+    <img class="story-image" src="{{ '/assets/images/home/feature-02.jpg' | relative_url }}" alt="">
+  </div>
+</section>
+<section class="section tint">
+  <div class="wrap">
+    <h2>{{ home.testimonials_title | escape }}</h2>
+    <div class="grid testimonial-grid">
+      {% for testimonial in home.testimonials %}
+      <article class="card quote">
+        <img class="quote-avatar" src="{{ testimonial.image | relative_url }}" alt="" loading="lazy">
+        <p>{{ testimonial.text | escape }}</p>
+        <strong><a href="{{ testimonial.link | escape }}">{{ testimonial.name | escape }}</a>, {{ testimonial.role | escape }}</strong>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <h2>{{ home.prices_title | escape }}</h2>
+    <p>{{ home.prices_description | escape }}</p>
+    <p><a class="button" href="{{ '/price/' | relative_url }}">{{ home.prices_label | escape }}</a></p>
+  </div>
+</section>

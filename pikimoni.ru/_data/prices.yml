@@ -1,0 +1,144 @@
+- program: I Can Sing
+  author: В. Мещерякова
+  prices:
+    - €5.49
+    - €7.49
+    - €19.99
+    - €37.99
+    - €67.99
+  image: /assets/images/prices/tild3839-6332-4263-b566-343936653439__photo.png
+- program: I Can Speak
+  author: В. Мещерякова
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3433-3630-4862-b930-666230336338__14.jpg
+- program: I Can Read
+  author: В. Мещерякова
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3066-3135-4636-b362-613030353237__7.jpg
+- program: Clumsy and Gracie
+  author: Н. Поддубная
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild6533-3464-4761-b966-386234663965____.jpg
+- program: I Can Write
+  author: В. Мещерякова
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3931-6439-4163-b439-366636313365__7.jpg
+- program: I Can Analyse
+  author: В. Мещерякова
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild6664-3364-4965-b235-306131663665__7.jpg
+- program: Английский для Подростков - 1
+  author: О. Герасимова
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3936-6338-4439-a336-343764623435__2026-03-06_13-16-23.png
+- program: Английский для Подростков - 2
+  author: О. Герасимова
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3936-6338-4439-a336-343764623435__2026-03-06_13-16-23.png
+- program: Английский для Взрослых - 1
+  author: М. Благушина
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3936-6338-4439-a336-343764623435__2026-03-06_13-16-23.png
+- program: Английский для Взрослых - 2
+  author: М. Благушина
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3264-6332-4666-a537-646363363631__2026-03-06_13-16-45.png
+- program: Английский для Взрослых - 3
+  author: М. Благушина
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3264-6332-4666-a537-646363363631__2026-03-06_13-16-45.png
+- program: Silly Stories for Starters
+  author: Е. Нефедьева
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild6363-6239-4863-b262-656132333662__silly_stories.jpg
+- program: Deus
+  author: Н. Поддубная
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3635-3539-4736-a566-316330373733__deus.png
+- program: Crowlie
+  author: Н. Поддубная
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild6464-3563-4130-b763-383939306232__crowlie_cover.jpg
+- program: Bonnie
+  author: Н. Поддубная
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3237-6631-4333-b338-666236623535__bonnie.png
+- program: Je Sais Parler
+  author: Ю. Трофимова
+  prices:
+    - €5.49
+    - €9.99
+    - €26.99
+    - €50.99
+    - €89.99
+  image: /assets/images/prices/tild3032-3333-4537-a432-396265363933__screenshot_2026_03_0.png

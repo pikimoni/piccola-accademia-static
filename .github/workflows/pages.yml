@@ -22,8 +22,10 @@ jobs:
           working-directory: pikimoni.ru
       - uses: actions/configure-pages@v5
         id: pages
-      - run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}/pikimoni.ru" --destination _site/pikimoni.ru
+      - run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}" --destination _site
         working-directory: pikimoni.ru
+      - run: python -m unittest discover -s scripts -p "test_*.py"
+      - run: python scripts/validate_site.py pikimoni.ru/_site --baseurl "${{ steps.pages.outputs.base_path }}"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./pikimoni.ru/_site

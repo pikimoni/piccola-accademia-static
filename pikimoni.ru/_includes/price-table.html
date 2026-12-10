@@ -1,0 +1,24 @@
+<div class="price-table-wrap">
+  <table class="price-table">
+    <thead>
+      <tr>
+        <th scope="col">Программа</th>
+        <th scope="col">Автор</th>
+        <th scope="col">7 days</th>
+        <th scope="col">30 days</th>
+        <th scope="col">90 days</th>
+        <th scope="col">180 days</th>
+        <th scope="col">365 days</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for program in site.data.prices %}
+      <tr>
+        <th scope="row"><img class="price-image" src="{{ program.image | relative_url }}" alt="" loading="lazy"> {{ program.program | escape }}</th>
+        <td>{{ program.author | escape }}</td>
+        {% for price in program.prices %}<td>{{ price | escape }}</td>{% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
