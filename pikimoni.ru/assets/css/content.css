@@ -4,6 +4,14 @@
     height: auto
 }
 
+.methodology-logo {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1.5rem
+}
+
 .story-grid {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr);

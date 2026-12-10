@@ -6,6 +6,8 @@ url: ""
 baseurl: ""
 markdown: kramdown
 permalink: pretty
+include:
+  - _ile.svg
 exclude:
   - README.md
   - Gemfile
