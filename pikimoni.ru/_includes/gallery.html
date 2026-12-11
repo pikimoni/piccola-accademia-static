@@ -1,6 +1,6 @@
 <div class="gallery-grid">
   {% for image in (1..17) %}
   {% assign image_name = image | prepend: '00' | slice: -2, 2 %}
-  <figure><img src="{{ '/assets/images/doska/work-' | append: image_name | append: '.png' | relative_url }}" alt="Творческая работа участника конкурса PIKIMONI" loading="lazy"></figure>
+  <figure><img src="{{ asset_prefix }}assets/images/doska/work-{{ image_name }}.png" alt="Творческая работа участника конкурса PIKIMONI" loading="lazy"></figure>
   {% endfor %}
 </div>

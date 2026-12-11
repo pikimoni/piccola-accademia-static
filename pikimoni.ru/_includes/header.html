@@ -1,14 +1,14 @@
 <header class="site-header">
   <div class="wrap nav-row">
-    <a class="brand" href="{{ '/' | relative_url }}"><img class="brand-logo" src="{{ '/assets/images/logo.svg' | relative_url }}" alt="PIKIMONI"></a>
+    <a class="brand" href="{{ asset_prefix }}"><img class="brand-logo" src="{{ asset_prefix }}assets/images/logo.svg" alt="PIKIMONI"></a>
     <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
     <nav class="site-nav" aria-label="Главная навигация">
-      <a href="{{ '/' | relative_url }}">Главная</a>
-      <a href="{{ '/about/' | relative_url }}">О нас</a>
-      <a href="{{ '/doska/' | relative_url }}">Стена Почета</a>
-      <a href="{{ '/price/' | relative_url }}">Цены</a>
+      <a href="{{ asset_prefix }}">Главная</a>
+      <a href="{{ asset_prefix }}about/">О нас</a>
+      <a href="{{ asset_prefix }}doska/">Стена Почета</a>
+      <a href="{{ asset_prefix }}price/">Цены</a>
       <a class="button small" href="https://i-love-english.pikimoni.net/">Вход</a>
-      <a class="button small outline" href="{{ '/vhod/' | relative_url }}">Регистрация</a>
+      <a class="button small outline" href="{{ asset_prefix }}vhod/">Регистрация</a>
     </nav>
   </div>
 </header>

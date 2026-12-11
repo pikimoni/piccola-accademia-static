@@ -5,10 +5,10 @@ layout: default
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <img class="methodology-logo" src="{{ '/assets/images/_ile.svg' | relative_url }}" alt="Методика ILE">
+      <img class="methodology-logo" src="{{ asset_prefix }}assets/images/_ile.svg" alt="Методика ILE">
       <p class="eyebrow">{{ home.eyebrow | escape }}</p>
       <h1>{{ home.introduction | escape }}</h1>
-      <p><a class="button" href="{{ '/vhod/' | relative_url }}">{{ home.start_label | escape }}</a> <a class="button alt" href="{{ '/price/' | relative_url }}">{{ home.prices_label | escape }}</a></p>
+      <p><a class="button" href="{{ asset_prefix }}vhod/">{{ home.start_label | escape }}</a> <a class="button alt" href="{{ asset_prefix }}price/">{{ home.prices_label | escape }}</a></p>
       <p><a class="button" href="{{ home.video.url | escape }}">{{ home.video.label | escape }}</a></p>
       <h2>{{ home.examples_title | escape }}</h2>
       <p>{% for example in home.examples %}{% unless forloop.first %} · {% endunless %}<a href="{{ example.url | escape }}">{{ example.label | escape }}</a>{% endfor %}</p>
@@ -16,7 +16,7 @@ layout: default
     <aside class="hero-card">
       <h2>{{ home.headline | escape }}</h2>
       <p>{{ home.headline_subtitle | escape }}</p>
-      <img class="feature-image" src="{{ '/assets/images/home/feature-02.jpg' | relative_url }}" alt="Юлия Ященко">
+      <img class="feature-image" src="{{ asset_prefix }}assets/images/home/feature-02.jpg" alt="Юлия Ященко">
       <p>{{ home.author_description | escape }}</p>
       <a href="{{ home.story.url | escape }}">{{ home.story.label | escape }}</a> · <a href="{{ home.author_vk | escape }}">VK</a>
     </aside>
@@ -62,7 +62,7 @@ layout: default
     <div class="grid testimonial-grid">
       {% for testimonial in home.testimonials %}
       <article class="card quote">
-        <img class="quote-avatar" src="{{ testimonial.image | relative_url }}" alt="" loading="lazy">
+        <img class="quote-avatar" src="{{ asset_prefix }}{{ testimonial.image }}" alt="" loading="lazy">
         <p>{{ testimonial.text | escape }}</p>
         <strong><a href="{{ testimonial.link | escape }}">{{ testimonial.name | escape }}</a>, {{ testimonial.role | escape }}</strong>
       </article>
@@ -74,6 +74,6 @@ layout: default
   <div class="wrap">
     <h2>{{ home.prices_title | escape }}</h2>
     <p>{{ home.prices_description | escape }}</p>
-    <p><a class="button" href="{{ '/price/' | relative_url }}">{{ home.prices_label | escape }}</a></p>
+    <p><a class="button" href="{{ asset_prefix }}price/">{{ home.prices_label | escape }}</a></p>
   </div>
 </section>

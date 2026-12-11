@@ -1,3 +1,11 @@
+{% assign asset_depth = 0 %}
+{% assign page_url_last_char = page.url | slice: -1 %}
+{% if page.url != '/' %}
+  {% assign page_path = page.url | remove_first: '/' | remove_last: '/' %}
+  {% assign asset_depth = page_path | split: '/' | size %}
+  {% unless page_url_last_char == '/' %}{% assign asset_depth = asset_depth | minus: 1 %}{% endunless %}
+{% endif %}
+{% capture asset_prefix %}{% if asset_depth > 0 %}{% for level in (1..asset_depth) %}../{% endfor %}{% else %}./{% endif %}{% endcapture %}
 <!doctype html>
 <html lang="{{ site.lang | default: 'ru' }}">
 
@@ -6,12 +14,12 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
     <meta name="description" content="{{ page.description | default: site.description }}">
-    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/content.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ asset_prefix }}assets/css/site.css">
+    <link rel="stylesheet" href="{{ asset_prefix }}assets/css/content.css">
 </head>
 
 <body class="theme-{{ site.theme_name | default: 'default' | escape }}">{% include header.html %}<main>{{ content }}</main>{% include footer.html %}
-    <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+    <script src="{{ asset_prefix }}assets/js/site.js"></script>
 </body>
 
 </html>

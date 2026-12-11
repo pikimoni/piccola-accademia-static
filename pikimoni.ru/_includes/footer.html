@@ -2,10 +2,10 @@
   <div class="wrap footer-grid">
     <div><strong>PIKIMONI</strong>
       <p>Учи любя, учись играя!</p>
-      <p><a href="{{ '/' | relative_url }}">На главную</a></p>
+      <p><a href="{{ asset_prefix }}">На главную</a></p>
     </div>
     <div><strong>Контакты</strong>
-      {% if page.layout == 'home' %}<img class="quote-avatar" src="{{ '/assets/images/home/feature-01.png' | relative_url }}" alt="">{% endif %}
+      {% if page.layout == 'home' %}<img class="quote-avatar" src="{{ asset_prefix }}assets/images/home/feature-01.png" alt="">{% endif %}
       <p><a href="mailto:support@pikimoni.net">support@pikimoni.net</a></p>
       <p>Написать: <a href="https://t.me/pikimoni16">Telegram</a> · <a href="https://vk.com/pikimoni">VK</a> · <a
           href="https://max.ru/u/f9LHodD0cOKuUvAvlfnliZsNWPNrmOMgmiKoR8tA71b3Huw_LB8voLzN0FU">Max</a></p>

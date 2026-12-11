@@ -14,7 +14,7 @@
     <tbody>
       {% for program in site.data.prices %}
       <tr>
-        <th scope="row"><img class="price-image" src="{{ program.image | relative_url }}" alt="" loading="lazy"> {{ program.program | escape }}</th>
+        <th scope="row"><img class="price-image" src="{{ asset_prefix }}{{ program.image }}" alt="" loading="lazy"> {{ program.program | escape }}</th>
         <td>{{ program.author | escape }}</td>
         {% for price in program.prices %}<td>{{ price | escape }}</td>{% endfor %}
       </tr>
