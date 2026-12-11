@@ -38,7 +38,7 @@ Replacing them would require a separate project to define the application and ac
 
 ## Content and themes
 
-The homepage is maintained in `_data/home.yml` and rendered by `_layouts/home.html`. The price table is maintained in `_data/prices.yml` and rendered by `_includes/price-table.html`; each entry has a program, an author, an image, and five prices in the order shown in the table. Team biographies are in `_data/administrators.yml` and `_data/authors.yml`, rendered by `_layouts/team.html`.
+The homepage is maintained in `_data/home.yml` and rendered by `_layouts/home.html`; its `getting_started` entries are displayed as separate paragraphs. The price table is maintained in `_data/prices.yml` and rendered by `_includes/price-table.html`; each entry has a program, an author, an image, and five prices in the order shown in the table. Team biographies are in `_data/administrators.yml` and `_data/authors.yml`, rendered by `_layouts/team.html`.
 
 `theme_name` in `_config.yml` selects a class on the page body. For example, a future winter theme can use `.theme-winter` selectors in the stylesheets and override the existing CSS custom properties. No seasonal styles are included yet.
 

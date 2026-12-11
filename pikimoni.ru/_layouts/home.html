@@ -7,16 +7,16 @@ layout: default
     <div>
       <img class="methodology-logo" src="{{ '/assets/images/_ile.svg' | relative_url }}" alt="Методика ILE">
       <p class="eyebrow">{{ home.eyebrow | escape }}</p>
-      <h1>{{ home.headline | escape }}</h1>
-      <p class="lead">{{ home.introduction | escape }}</p>
+      <h1>{{ home.introduction | escape }}</h1>
       <p><a class="button" href="{{ '/vhod/' | relative_url }}">{{ home.start_label | escape }}</a> <a class="button alt" href="{{ '/price/' | relative_url }}">{{ home.prices_label | escape }}</a></p>
       <p><a class="button" href="{{ home.video.url | escape }}">{{ home.video.label | escape }}</a></p>
       <h2>{{ home.examples_title | escape }}</h2>
       <p>{% for example in home.examples %}{% unless forloop.first %} · {% endunless %}<a href="{{ example.url | escape }}">{{ example.label | escape }}</a>{% endfor %}</p>
     </div>
     <aside class="hero-card">
-      <h2>{{ home.headline_subtitle | escape }}</h2>
-      <img class="feature-image" src="{{ '/assets/images/home/feature-01.png' | relative_url }}" alt="">
+      <h2>{{ home.headline | escape }}</h2>
+      <p>{{ home.headline_subtitle | escape }}</p>
+      <img class="feature-image" src="{{ '/assets/images/home/feature-02.jpg' | relative_url }}" alt="Юлия Ященко">
       <p>{{ home.author_description | escape }}</p>
       <a href="{{ home.story.url | escape }}">{{ home.story.label | escape }}</a> · <a href="{{ home.author_vk | escape }}">VK</a>
     </aside>
@@ -50,9 +50,10 @@ layout: default
   </div>
 </section>
 <section class="section" id="how-to-start">
-  <div class="wrap story-grid">
-    <p>{{ home.getting_started | escape }}</p>
-    <img class="story-image" src="{{ '/assets/images/home/feature-02.jpg' | relative_url }}" alt="">
+  <div class="wrap">
+    {% for paragraph in home.getting_started %}
+    <p>{{ paragraph | escape }}</p>
+    {% endfor %}
   </div>
 </section>
 <section class="section tint">

@@ -1,7 +1,13 @@
+.nav-row {
+    width: calc(100% - 32px)
+}
+
 .brand-logo {
     display: block;
-    width: 150px;
-    height: auto
+    width: auto;
+    height: auto;
+    max-width: calc(100vw - 88px);
+    max-height: 62px
 }
 
 .methodology-logo {
