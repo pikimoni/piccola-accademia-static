@@ -17,16 +17,7 @@ bundle exec jekyll serve --livereload
 
 Open `http://127.0.0.1:4000`.
 
-To validate a built site and compare its content with the local legacy export, run from the repository root:
-
-```bash
-cd pikimoni.ru
-bundle exec jekyll build
-cd ..
-python scripts/validate_site.py pikimoni.ru/_site --legacy legacy/pikimoni.ru
-```
-
-CI checks generated pages and local links without the ignored legacy export. The legacy comparison also checks visible text, prices, links, and raster images; it does not establish image rights or verify external services.
+The deployment workflow builds the site but does not check links or compare it with the legacy export.
 
 The migration replaces legacy internal routes with the new routes, changes the presentation, and omits decorative Tilda SVG icons. It restores the export's wording rather than the earlier reconstruction's summaries; for example, the school-account price previously shown on the registration page was not present in the export and was removed. No prices or claims were updated from external sources.
 
@@ -44,10 +35,11 @@ The homepage is maintained in `_data/home.yml` and rendered by `_layouts/home.ht
 
 ## Publish on GitHub Pages
 
-1. Create a GitHub repository named `piccola-accademia-static`.
-2. Push the repository to the `main` branch.
-3. In **Settings > Pages**, choose **GitHub Actions** as source.
-4. The included workflow builds and deploys the Jekyll site.
+The Pages workflow publishes this site at [https://pikimoni.github.io/www/pikimoni.ru/](https://pikimoni.github.io/www/pikimoni.ru/). It stages the generated files under `_site/pikimoni.ru/` in the Pages artifact, leaving sibling directories available for other sites in this repository.
+
+In the `PIKIMONI/www` repository, choose **GitHub Actions** as the source in **Settings > Pages**. The workflow builds and deploys on pushes to `main`.
+
+The workflow's `github-pages` artifact is retained for one day by default. Download it from the Actions run page or with `gh run download <run-id> --repo PIKIMONI/www --name github-pages`; the PIKIMONI files are under `pikimoni.ru/` and can be served at the matching URL path.
 
 ## Custom domain
 
