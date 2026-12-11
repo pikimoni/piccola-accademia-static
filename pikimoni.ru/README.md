@@ -44,10 +44,11 @@ The homepage is maintained in `_data/home.yml` and rendered by `_layouts/home.ht
 
 ## Publish on GitHub Pages
 
-1. Create a GitHub repository named `piccola-accademia-static`.
-2. Push the repository to the `main` branch.
-3. In **Settings > Pages**, choose **GitHub Actions** as source.
-4. The included workflow builds and deploys the Jekyll site.
+The Pages workflow publishes this site at [https://pikimoni.github.io/www/pikimoni.ru/](https://pikimoni.github.io/www/pikimoni.ru/). It stages the generated files under `_site/pikimoni.ru/` in the Pages artifact, leaving sibling directories available for other sites in this repository.
+
+In the `PIKIMONI/www` repository, choose **GitHub Actions** as the source in **Settings > Pages**. The workflow builds and deploys on pushes to `main`.
+
+The workflow's `github-pages` artifact is retained for one day by default. Download it from the Actions run page or with `gh run download <run-id> --repo PIKIMONI/www --name github-pages`; the PIKIMONI files are under `pikimoni.ru/` and can be served at the matching URL path.
 
 ## Custom domain
 
